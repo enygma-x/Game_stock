@@ -1,0 +1,27 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Entornos de desarrollo
+.vscode/
+.idea/
+
+# Archivos temporales
+*.swp
+*.swo
+*.tmp
+*~
+
+# Logs locales (no los del teléfono)
+logs/*
+!logs/.gitkeep
+
+# Compilados / empaquetados futuros
+dist/
+build/
+*.zip
+*.tar.gz
+
+# Archivos de backup
+*.bak
+*.old
